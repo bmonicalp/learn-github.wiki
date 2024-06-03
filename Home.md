@@ -1,14 +1,12 @@
 # Laboratório – Módulo 3: Collaboration Features
 
-## Passo a passo:
+##  1. Criando Repositório
 
-###  1. Criando Repositório
-
-Requisitos:
+**Requisitos**:
 
     Conta GitHub
 
-Procedimento:
+**Procedimento**:
 
 1. Acesse [github.com](https://github.com/) no seu navegador e faça login em sua conta (clique no botão “Sign In” localizado no canto superior direito)    
 1. Após fazer login, clique no avatar no canto superior direito, selecione "Your repositories" e depois clique em "New”
